@@ -20,13 +20,13 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.ninthbalcony.pushuprpg.ui.theme.DarkSurface
-import com.ninthbalcony.pushuprpg.ui.theme.OrangeAccent
 import com.ninthbalcony.pushuprpg.ui.theme.TextPrimary
 
 /**
@@ -49,21 +49,21 @@ fun AppTopBar(
     ) {
         Box(
             modifier = Modifier
-                .size(48.dp)
-                .clip(RoundedCornerShape(14.dp))
-                .background(OrangeAccent.copy(alpha = 0.18f))
-                .border(1.5.dp, OrangeAccent, RoundedCornerShape(14.dp))
+                .size(40.dp)
+                .clip(RoundedCornerShape(10.dp))
+                .background(Color.White.copy(alpha = 0.08f))
+                .border(1.dp, Color.White.copy(alpha = 0.18f), RoundedCornerShape(10.dp))
                 .clickable(role = Role.Button, onClick = onBack),
             contentAlignment = Alignment.Center
         ) {
             Icon(
                 imageVector = Icons.AutoMirrored.Filled.ArrowBack,
                 contentDescription = "Back",
-                tint = OrangeAccent,
-                modifier = Modifier.size(30.dp)
+                tint = TextPrimary,
+                modifier = Modifier.size(24.dp)
             )
         }
-        Spacer(Modifier.width(14.dp))
+        Spacer(Modifier.width(12.dp))
         Text(
             text = title,
             fontSize = 20.sp,
