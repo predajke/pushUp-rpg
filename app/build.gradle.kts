@@ -107,6 +107,7 @@ dependencies {
     // Google Services
     implementation(libs.play.services.auth)
     implementation("com.google.android.gms:play-services-ads:25.5.0")
+    implementation("com.google.android.ump:user-messaging-platform:3.2.0")
     implementation("com.google.android.gms:play-services-games-v2:20.1.2")
 
     // Firebase

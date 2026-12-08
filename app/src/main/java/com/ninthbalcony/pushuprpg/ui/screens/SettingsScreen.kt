@@ -417,6 +417,25 @@ private fun SettingsTabContent(
             }
         }
 
+        // --- Privacy (UMP) — shown only where required (EEA/UK) ---
+        val privacyActivity = LocalActivity.current as? com.ninthbalcony.pushuprpg.MainActivity
+        if (privacyActivity?.consentManager?.privacyOptionsRequired == true) {
+            SettingsSection(title = AppStrings.t(language, "privacy_settings")) {
+                Button(
+                    onClick = { privacyActivity.consentManager.showPrivacyOptions(privacyActivity) },
+                    modifier = Modifier.fillMaxWidth(),
+                    colors = ButtonDefaults.buttonColors(containerColor = ButtonGray),
+                    shape = RoundedCornerShape(8.dp)
+                ) {
+                    Text(
+                        text = AppStrings.t(language, "privacy_settings"),
+                        color = Color.White,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
+            }
+        }
+
         // --- Log out / Exit game ---
         val activity = LocalActivity.current
         SettingsSection(title = AppStrings.t(language, "sec_exit")) {

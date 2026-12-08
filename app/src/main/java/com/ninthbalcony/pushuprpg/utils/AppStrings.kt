@@ -105,6 +105,7 @@ object AppStrings {
         "btn_off"           to m("Off", "Выкл", "No",  "Non", "Aus", "Não"),
 
         // --- Настройки — Информация ---
+        "privacy_settings"  to m("Privacy settings", "Настройки конфиденциальности", "Ajustes de privacidad", "Paramètres de confidentialité", "Datenschutzeinstellungen", "Configurações de privacidade"),
         "sec_info"          to m("Information",     "Информация",        "Información",         "Informations",        "Informationen",     "Informações"),
         "info_pushups"      to m("Total push-ups",  "Всего отжиманий",   "Total flexiones",     "Total pompes",        "Ges. Liegestütze",  "Total flexões"),
         "info_monsters"     to m("Monsters killed", "Монстров убито",    "Monstruos matados",   "Monstres tués",       "Besiegte Monster",  "Monstros mortos"),

@@ -33,6 +33,8 @@ class MainActivity : ComponentActivity() {
 
     private lateinit var cloudSyncManager: CloudSyncManager
     private lateinit var adManager: AdManager
+    lateinit var consentManager: com.ninthbalcony.pushuprpg.managers.ConsentManager
+        private set
     private lateinit var playGamesManager: PlayGamesManager
     private lateinit var antiCheatManager: AntiCheatManager
     private lateinit var onboardingManager: OnboardingManager
@@ -53,7 +55,11 @@ class MainActivity : ComponentActivity() {
         // Initialize managers
         cloudSyncManager = CloudSyncManager(this, lifecycleScope)
         adManager = AdManager(this)
-        adManager.preloadRewardedAd()
+        consentManager = com.ninthbalcony.pushuprpg.managers.ConsentManager(this)
+        consentManager.gather(this) {
+            adManager.adsAllowed = true
+            adManager.preloadRewardedAd()
+        }
         playGamesManager = PlayGamesManager(this, lifecycleScope)
         antiCheatManager = AntiCheatManager()
         onboardingManager = OnboardingManager()

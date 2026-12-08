@@ -32,7 +32,11 @@ class AdManager(private val context: Context) {
     private var isAdLoading = false
     private var lastAdLoadTime = 0L
 
+    /** Set true by MainActivity after UMP consent allows ad requests. */
+    @Volatile var adsAllowed = false
+
     fun preloadRewardedAd() {
+        if (!adsAllowed) return
         if (isAdLoading || rewardedAd != null) {
             Log.d(TAG, "Ad already loaded or loading - skipping preload")
             return
@@ -68,6 +72,7 @@ class AdManager(private val context: Context) {
         onRewardEarned: () -> Unit,
         onAdDismissed: () -> Unit
     ) {
+        if (!adsAllowed) { onAdDismissed(); return }
         // If no ad is preloaded, start loading
         if (rewardedAd == null && !isAdLoading) {
             Log.d(TAG, "No preloaded ad, starting load...")
