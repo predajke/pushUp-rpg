@@ -425,6 +425,11 @@ fun LeaderboardScreen(
         val merged = (liveEntries + friends).distinctBy { it.uid }
         mapEntriesToPlayers(merged, me, friendUids)
     }
+    // Real position of the local player in the merged list (me.rank is only a placeholder).
+    val meRanked = remember(players, me) {
+        val row = players.firstOrNull { it.isMe }
+        me.copy(rank = row?.rank ?: (players.count { it.totalPushUps > me.totalPushUps } + 1))
+    }
     val filtered = remember(players, me, scope, period, query) { applyFilters(players, me, scope, period, query) }
 
     val scopes = remember(language) {
@@ -583,7 +588,7 @@ fun LeaderboardScreen(
                 }
 
                 StickyMeRow(
-                    me = me,
+                    me = meRanked,
                     modifier = Modifier
                         .align(Alignment.BottomCenter)
                         .navigationBarsPadding(),

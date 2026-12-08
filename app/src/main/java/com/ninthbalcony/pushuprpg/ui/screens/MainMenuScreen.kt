@@ -1057,7 +1057,9 @@ fun TopBar(
                     GameIcon(R.drawable.icon_streak, size = 11.dp)
                     Spacer(Modifier.width(3.dp))
                     Text(
-                        text = "Streak ${state.currentStreak} days",
+                        text = "${AppStrings.t(state.language, "streak_label")} ${state.currentStreak} " +
+                            if (state.currentStreak == 1 && state.language == "en") "day"
+                            else AppStrings.t(state.language, "streak_days"),
                         fontSize = 11.sp,
                         color = OrangeLight
                     )

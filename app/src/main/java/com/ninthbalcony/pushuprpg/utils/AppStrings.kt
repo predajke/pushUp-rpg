@@ -184,6 +184,7 @@ object AppStrings {
         "period_year"       to m("Last year",       "За последний год",     "Último año",       "Dernière année",       "Letztes Jahr",     "Último ano"),
         "period_all"        to m("Total",           "За всё время",         "Total",            "Total",                "Gesamt",           "Total"),
         "streak_current"    to m("Current Streak",  "Текущий стрик",        "Racha actual",     "Série actuelle",       "Aktuelle Serie",   "Sequência atual"),
+        "streak_label"      to m("Streak",          "Стрик",                "Racha",            "Série",                "Serie",            "Sequência"),
         "streak_days"       to m("days",            "дн.",                  "días",             "jours",                "Tage",             "dias"),
         "streak_best"       to m("Longest Streak",  "Лучший стрик",         "Mejor racha",      "Meilleure série",      "Längste Serie",    "Melhor sequência"),
         "rpg_stats"         to m("RPG Stats",       "RPG Статистика",       "Stats RPG",        "Stats RPG",            "RPG-Werte",        "Stats RPG"),
