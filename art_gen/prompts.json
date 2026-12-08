@@ -1,0 +1,160 @@
+{
+ "style": "dark fantasy game art, hand-painted digital illustration, visible brush strokes, dramatic chiaroscuro lighting, charcoal black background, warm orange ember glow, gritty worn metal, highly detailed, diablo style item art",
+ "negative": "text, letters, words, writing, watermark, signature, logo, caption, numbers, frame, border, blurry, lowres, jpeg artifacts, deformed, cartoon, anime, chibi, 3d render, photo, photorealistic, plastic, duplicate, collage, multiple objects, split image",
+ "sizes": {
+  "item": [
+   1024,
+   1024
+  ],
+  "portrait": [
+   832,
+   1216
+  ],
+  "wide": [
+   1344,
+   768
+  ],
+  "texture": [
+   1024,
+   1024
+  ]
+ },
+ "assets": [
+  {
+   "category": "brand",
+   "id": "logo_emblem",
+   "name_ru": "Эмблема (знак логотипа)",
+   "kind": "item",
+   "prompt": "heraldic emblem, armored clenched fist gripping an upright glowing sword, round iron shield behind it, forged dark iron with glowing orange edges, bold readable silhouette, single object, isolated, centered, plain dark charcoal background, soft rim light",
+   "used_in": "логотип: знак слева от надписи; текст PUSHUP RPG набираю шрифтом отдельно"
+  },
+  {
+   "category": "brand",
+   "id": "app_icon",
+   "name_ru": "Иконка приложения",
+   "kind": "item",
+   "prompt": "mobile game app icon, one strong symbol, clenched armored fist punching upward wrapped in orange fire, bold simple shapes, wide empty margins, dark charcoal background with soft orange radial glow",
+   "used_in": "иконка Play и лаунчера (mipmap), безопасная зона 70%"
+  },
+  {
+   "category": "brand",
+   "id": "feature_graphic_bg",
+   "name_ru": "Фон для feature graphic",
+   "kind": "wide",
+   "prompt": "muscular armored warrior standing in a dark dungeon corridor facing a looming shadow demon in the distance, orange torch light on the left, cold purple haze on the right, cinematic wide shot, empty space in the center",
+   "used_in": "Play Console 1024x500 и баннер героя"
+  },
+  {
+   "category": "ui",
+   "id": "item_cell_bg",
+   "name_ru": "Фон ячейки предмета",
+   "kind": "texture",
+   "prompt": "seamless dark stone and iron texture, square tile, very soft vignette, lighter in the center, empty, subtle scratches",
+   "used_in": "инвентарь, магазин, лог предметов"
+  },
+  {
+   "category": "ui",
+   "id": "item_cell_frame",
+   "name_ru": "Рамка ячейки",
+   "kind": "item",
+   "prompt": "ornate square inventory slot frame, thin forged iron border, riveted corner plates, grey bronze metal, empty center, symmetrical, plain black background",
+   "used_in": "рамка с окраской по редкости"
+  },
+  {
+   "category": "ui",
+   "id": "button_orange_texture",
+   "name_ru": "Фон основной кнопки",
+   "kind": "texture",
+   "prompt": "glowing molten orange metal plate texture, subtle embers, soft gradient, empty, no objects",
+   "used_in": "основная кнопка (Save, Watch)"
+  },
+  {
+   "category": "ui",
+   "id": "button_dark_texture",
+   "name_ru": "Фон вторичной кнопки",
+   "kind": "texture",
+   "prompt": "dark brushed iron plate texture, very subtle grain, empty, no objects",
+   "used_in": "вторичные кнопки"
+  },
+  {
+   "category": "items",
+   "id": "weapon_crossbow",
+   "name_ru": "Арбалет",
+   "kind": "item",
+   "prompt": "rpg item icon, medieval crossbow weapon, wooden stock with steel bow limbs, taut bowstring, trigger and bolt groove, small orange glowing runes, side view, horizontal, whole weapon visible, single object, isolated, centered, plain dark charcoal background, soft rim light",
+   "used_in": "замена винтовки в Weapon 2"
+  },
+  {
+   "category": "items",
+   "id": "weapon_war_axe",
+   "name_ru": "Боевой топор",
+   "kind": "item",
+   "prompt": "rpg item icon, double bladed black steel war axe, leather wrapped haft, ember orange cracks glowing in the blades, three quarter view, single object, isolated, centered, plain dark charcoal background, soft rim light",
+   "used_in": "предмет оружия"
+  },
+  {
+   "category": "items",
+   "id": "weapon_scythe",
+   "name_ru": "Коса",
+   "kind": "item",
+   "prompt": "rpg item icon, reaper scythe weapon, long straight dark wooden pole with one big curved steel blade at the top, purple glow on the edge, diagonal view, whole weapon visible, single object, isolated, centered, plain dark charcoal background, soft rim light",
+   "used_in": "перерисовка косы без чёрного квадрата"
+  },
+  {
+   "category": "items",
+   "id": "weapon_hammer",
+   "name_ru": "Боевой молот",
+   "kind": "item",
+   "prompt": "rpg item icon, medieval war hammer weapon, long straight wooden handle with a heavy square iron hammer head on top, leather grip, small orange glowing rune on the head, diagonal view, whole weapon visible, single object, isolated, centered, plain dark charcoal background, soft rim light",
+   "used_in": "оружие"
+  },
+  {
+   "category": "items",
+   "id": "armor_helm",
+   "name_ru": "Шлем",
+   "kind": "item",
+   "prompt": "rpg item icon, horned iron viking helmet, dented, dark steel, single object, isolated, centered, plain dark charcoal background, soft rim light",
+   "used_in": "голова"
+  },
+  {
+   "category": "backgrounds",
+   "id": "bg_daily_spin",
+   "name_ru": "Daily Spin",
+   "kind": "wide",
+   "prompt": "worn wooden wheel of fortune with iron studs on a dark stone dungeon wall, torch light, orange firelight, scattered gold coins and gems, empty dark center, medieval tavern",
+   "used_in": "баннер Daily Spin (вместо цирка)"
+  },
+  {
+   "category": "backgrounds",
+   "id": "bg_shop_night",
+   "name_ru": "Лавка",
+   "kind": "portrait",
+   "prompt": "fantasy merchant shop interior, shelves with potions armor and scrolls, warm lantern light, dark wooden beams, deep shadows, low contrast, soft focus, no signs",
+   "used_in": "фон Shop, без надписей"
+  },
+  {
+   "category": "backgrounds",
+   "id": "bg_forge",
+   "name_ru": "Кузница",
+   "kind": "wide",
+   "prompt": "dark fantasy forge interior, glowing furnace, anvil, hanging tools, sparks, deep shadows, no people",
+   "used_in": "фон Forge"
+  },
+  {
+   "category": "backgrounds",
+   "id": "bg_menu",
+   "name_ru": "Главное меню",
+   "kind": "portrait",
+   "prompt": "dark dungeon stone corridor leading to a distant orange torch glow, mist on the floor, deep vignette, empty center",
+   "used_in": "фон главного меню"
+  },
+  {
+   "category": "items",
+   "id": "npc_blacksmith",
+   "name_ru": "Кузнец",
+   "kind": "item",
+   "prompt": "painted portrait of a bearded blacksmith hammering glowing metal on an anvil, sparks flying, leather apron, strong orange fire light, painterly style, single object, isolated, centered, plain dark charcoal background, soft rim light",
+   "used_in": "картинка Forge"
+  }
+ ]
+}

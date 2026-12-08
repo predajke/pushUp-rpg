@@ -1,0 +1,19 @@
+{
+  "comfy_url": "http://127.0.0.1:8188",
+
+  "workflow": "",
+  "checkpoint": "sd_xl_base_1.0.safetensors",
+  "steps": 30,
+  "cfg": 6.0,
+  "sampler": "dpmpp_2m",
+  "scheduler": "karras",
+
+  "variants": 2,
+  "seed_base": 0,
+  "timeout_s": 600,
+  "out_dir": "out",
+
+  "style_override": "",
+  "prompt_suffix": "",
+  "negative_suffix": ""
+}
