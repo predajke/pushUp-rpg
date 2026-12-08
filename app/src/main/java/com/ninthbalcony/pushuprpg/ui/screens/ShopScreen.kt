@@ -1,5 +1,8 @@
 package com.ninthbalcony.pushuprpg.ui.screens
 
+import com.ninthbalcony.pushuprpg.ui.components.BurstStyle
+import com.ninthbalcony.pushuprpg.ui.components.ParticleBurst
+import com.ninthbalcony.pushuprpg.ui.components.rarityTier
 import com.ninthbalcony.pushuprpg.ui.components.AppTopBar
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.Canvas
@@ -1422,6 +1425,12 @@ fun MergedDialog(item: Item, language: String, onDismiss: () -> Unit) {
                     modifier = Modifier.matchParentSize()
                 )
             }
+            ParticleBurst(
+                tier = rarityTier(item.rarity),
+                colors = listOf(Color(0xFFFFE082), Color(0xFFFFB300), Color(0xFFFF6B00), Color.White, rarityColor),
+                style = BurstStyle.SPARKS,
+                modifier = Modifier.matchParentSize()
+            )
             Column(
                 modifier = Modifier.padding(36.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
@@ -2718,6 +2727,14 @@ private fun SpinResultDialog(
                 }
             }
 
+            ParticleBurst(
+                tier = when (result.type) {
+                    "boss_cube" -> 5; "clover_box" -> 4; "rare_spin" -> 3; "uncommon_spin" -> 2; else -> 1
+                },
+                colors = listOf(rewardColor, Color(0xFFFFD700), Color.White, Color(0xFFFF6B00), Color(0xFFE91E63), Color(0xFF00BCD4)),
+                style = BurstStyle.CONFETTI,
+                modifier = Modifier.matchParentSize()
+            )
             Column(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 modifier = Modifier
