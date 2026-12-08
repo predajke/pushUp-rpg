@@ -2421,7 +2421,12 @@ private fun DailySpinSection(
                 .padding(12.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            // Заголовок убран — он уже нарисован на картинке bg_spin
+            Text(
+                text = AppStrings.t(language, "daily_spin_section"),
+                color = Color(0xFFFFD700),
+                fontSize = 18.sp,
+                fontWeight = FontWeight.Bold
+            )
             Spacer(modifier = Modifier.height(4.dp))
 
             Text("▼", color = Color(0xFFFFD700), fontSize = 14.sp)
