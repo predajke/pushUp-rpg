@@ -1,5 +1,6 @@
 package com.ninthbalcony.pushuprpg.ui.screens
 
+import com.ninthbalcony.pushuprpg.ui.components.AppTopBar
 import androidx.compose.animation.animateContentSize
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -53,25 +54,11 @@ fun BestiaryScreen(
             .fillMaxSize()
             .background(DarkBackground)
     ) {
-        TopAppBar(
-            title = {
-                Text(
-                    text = title,
-                    color = TextPrimary,
-                    fontWeight = FontWeight.Bold
-                )
-            },
-            navigationIcon = {
-                IconButton(onClick = onBack) {
-                    Icon(
-                        imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                        contentDescription = "Back",
-                        tint = TextPrimary
-                    )
-                }
-            },
-            colors = TopAppBarDefaults.topAppBarColors(containerColor = DarkSurface)
-        )
+        AppTopBar(
+ title = title,
+ onBack = onBack,
+ modifier = Modifier.background(DarkSurface).statusBarsPadding()
+)
 
         LazyColumn(
             modifier = Modifier.fillMaxSize().navigationBarsPadding(),

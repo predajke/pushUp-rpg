@@ -1,5 +1,6 @@
 package com.ninthbalcony.pushuprpg.ui.screens
 
+import com.ninthbalcony.pushuprpg.ui.components.AppTopBar
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -116,21 +117,11 @@ fun ItemLogScreen(
     Column(
         modifier = Modifier.fillMaxSize().background(DarkBackground)
     ) {
-        TopAppBar(
-            title = {
-                Text(
-                    text = "${AppStrings.t(language, "item_log")} ($collectedCount/${allItems.size})",
-                    color = TextPrimary,
-                    fontWeight = FontWeight.Bold
-                )
-            },
-            navigationIcon = {
-                IconButton(onClick = onBack) {
-                    Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back", tint = TextPrimary)
-                }
-            },
-            colors = TopAppBarDefaults.topAppBarColors(containerColor = DarkSurface)
-        )
+        AppTopBar(
+ title = "${AppStrings.t(language, "item_log")} ($collectedCount/${allItems.size})",
+ onBack = onBack,
+ modifier = Modifier.background(DarkSurface).statusBarsPadding()
+)
 
         LazyVerticalGrid(
             columns = GridCells.Fixed(5),

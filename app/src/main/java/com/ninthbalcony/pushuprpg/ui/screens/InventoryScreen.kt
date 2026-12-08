@@ -1,5 +1,6 @@
 package com.ninthbalcony.pushuprpg.ui.screens
 
+import com.ninthbalcony.pushuprpg.ui.components.AppTopBar
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.infiniteRepeatable
@@ -1118,28 +1119,11 @@ fun InventoryScreen(
         ScreenBackground("bg_inventory_overall")
         Column(modifier = Modifier.fillMaxSize().statusBarsPadding()) {
             // Топбар
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .background(DarkSurface)
-                    .padding(horizontal = 8.dp, vertical = 12.dp),
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                IconButton(onClick = onBack) {
-                    Icon(
-                        imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                        contentDescription = "Back",
-                        tint = TextPrimary
-                    )
-                }
-                Text(
-                    text = AppStrings.t(language, "inventory"),
-                    fontSize = 20.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = TextPrimary
-                )
-                Spacer(modifier = Modifier.weight(1f))
-                Row(
+            AppTopBar(
+ title = AppStrings.t(language, "inventory"),
+ onBack = onBack,
+ trailing = {
+Row(
                     verticalAlignment = Alignment.CenterVertically,
                     modifier = Modifier.padding(end = 16.dp),
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
@@ -1156,7 +1140,8 @@ fun InventoryScreen(
                     }
                     Text(text = state.playerName, fontSize = 14.sp, color = TextSecondary)
                 }
-            }
+ }
+)
 
             Box(modifier = Modifier.fillMaxSize()) {
                 Column(

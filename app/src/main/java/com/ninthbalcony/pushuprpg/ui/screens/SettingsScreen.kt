@@ -1,5 +1,6 @@
 package com.ninthbalcony.pushuprpg.ui.screens
 
+import com.ninthbalcony.pushuprpg.ui.components.AppTopBar
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import com.ninthbalcony.pushuprpg.BuildConfig
@@ -93,30 +94,13 @@ fun SettingsScreen(
         ScreenBackground("bg_settings_overall")
         Column(modifier = Modifier.fillMaxSize().statusBarsPadding()) {
             // --- Top bar ---
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .background(DarkSurface)
-                    .padding(horizontal = 8.dp, vertical = 12.dp),
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                IconButton(onClick = onBack) {
-                    Icon(
-                        imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                        contentDescription = "Back",
-                        tint = TextPrimary
-                    )
-                }
-                Text(
-                    text = if (selectedTab == 0)
+            AppTopBar(
+ title = if (selectedTab == 0)
                         AppStrings.t(language, "profile_tab")
                     else
                         AppStrings.t(language, "settings"),
-                    fontSize = 20.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = TextPrimary
-                )
-            }
+ onBack = onBack
+)
 
             // --- Tabs ---
             TabRow(

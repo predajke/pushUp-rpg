@@ -1,5 +1,6 @@
 package com.ninthbalcony.pushuprpg.ui.screens
 
+import com.ninthbalcony.pushuprpg.ui.components.AppTopBar
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -53,25 +54,11 @@ fun ProgressScreen(
     Column(
         modifier = Modifier.fillMaxSize()
     ) {
-        TopAppBar(
-            title = {
-                Text(
-                    text = AppStrings.t(language, "progress"),
-                    color = TextPrimary,
-                    fontWeight = FontWeight.Bold
-                )
-            },
-            navigationIcon = {
-                IconButton(onClick = onBack) {
-                    Icon(
-                        imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                        contentDescription = "Back",
-                        tint = TextPrimary
-                    )
-                }
-            },
-            colors = TopAppBarDefaults.topAppBarColors(containerColor = DarkSurface)
-        )
+        AppTopBar(
+ title = AppStrings.t(language, "progress"),
+ onBack = onBack,
+ modifier = Modifier.background(DarkSurface).statusBarsPadding()
+)
 
         Column(
             modifier = Modifier

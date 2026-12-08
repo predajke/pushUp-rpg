@@ -1,5 +1,6 @@
 package com.ninthbalcony.pushuprpg.ui.screens
 
+import com.ninthbalcony.pushuprpg.ui.components.AppTopBar
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -452,35 +453,7 @@ fun LeaderboardScreen(
         Column(modifier = Modifier.fillMaxSize()) {
 
             // ── Header ───────────────────────────────────────────────────────
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(start = 14.dp, end = 14.dp, top = 14.dp, bottom = 10.dp),
-            ) {
-                Text(
-                    text = "‹",
-                    color = TextSecondary,
-                    fontSize = 18.sp,
-                    modifier = Modifier
-                        .align(Alignment.CenterStart)
-                        .clickable(onClick = onBack),
-                )
-                Row(
-                    modifier = Modifier.align(Alignment.Center),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(6.dp),
-                ) {
-                    Text("✦", color = GoldAccent.copy(alpha = 0.85f), fontSize = 12.sp)
-                    Text(
-                        text = "LEADERBOARD",
-                        color = GoldAccent,
-                        fontSize = 16.sp,
-                        fontWeight = FontWeight.Bold,
-                        letterSpacing = 0.22.sp,
-                    )
-                    Text("✦", color = GoldAccent.copy(alpha = 0.85f), fontSize = 12.sp)
-                }
-            }
+            AppTopBar(title = "LEADERBOARD", onBack = onBack)
             Box(Modifier.fillMaxWidth().height(1.dp).background(LbLine))
 
             // ── Offline banner ───────────────────────────────────────────────

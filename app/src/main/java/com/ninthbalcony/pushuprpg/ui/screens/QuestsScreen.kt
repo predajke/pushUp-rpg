@@ -1,5 +1,6 @@
 package com.ninthbalcony.pushuprpg.ui.screens
 
+import com.ninthbalcony.pushuprpg.ui.components.AppTopBar
 import androidx.activity.compose.LocalActivity
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.Image
@@ -79,27 +80,11 @@ fun QuestsScreen(
             .statusBarsPadding()
     ) {
         // Top bar
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .background(DarkSurface)
-                .padding(horizontal = 16.dp, vertical = 12.dp),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            TextButton(onClick = onBack) {
-                Text("‹", color = OrangeAccent, fontSize = 22.sp, fontWeight = FontWeight.Bold)
-            }
-            Spacer(modifier = Modifier.width(4.dp))
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                GameIcon(R.drawable.icon_quests, size = 20.dp)
-                Text(
-                    text = AppStrings.t(language, "quests"),
-                    color = TextPrimary,
-                    fontWeight = FontWeight.Bold,
-                    fontSize = 18.sp
-                )
-            }
-        }
+        AppTopBar(
+            title = AppStrings.t(language, "quests"),
+            onBack = onBack,
+            trailing = { GameIcon(R.drawable.icon_quests, size = 24.dp) }
+        )
 
         LazyColumn(
             modifier = Modifier

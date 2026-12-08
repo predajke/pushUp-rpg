@@ -24,8 +24,8 @@ android {
         applicationId = "com.ninthbalcony.pushuprpg"
         minSdk = 29
         targetSdk = 36
-        versionCode = 17
-        versionName = "1.3.2"
+        versionCode = 18
+        versionName = "1.4.0"
 
         // Bundle native debug symbols into the AAB so Play Console / Crashlytics
         // can de-symbolicate native crash stack traces (Firebase, Play Services, Lottie).
@@ -106,7 +106,7 @@ dependencies {
 
     // Google Services
     implementation(libs.play.services.auth)
-    implementation("com.google.android.gms:play-services-ads:22.6.0")
+    implementation("com.google.android.gms:play-services-ads:25.5.0")
     implementation("com.google.android.gms:play-services-games-v2:20.1.2")
 
     // Firebase

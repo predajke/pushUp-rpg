@@ -1,5 +1,6 @@
 package com.ninthbalcony.pushuprpg.ui.screens
 
+import com.ninthbalcony.pushuprpg.ui.components.AppTopBar
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
@@ -372,28 +373,11 @@ fun ShopScreen(
     ) {
         ScreenBackground("bg_shop_overall")
     Column(modifier = Modifier.fillMaxSize().statusBarsPadding()) {
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .background(DarkSurface)
-                .padding(horizontal = 8.dp, vertical = 12.dp),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            IconButton(onClick = onBack) {
-                Icon(
-                    imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                    contentDescription = "Back",
-                    tint = TextPrimary
-                )
-            }
-            Text(
-                text = AppStrings.t(language, "shop"),
-                fontSize = 20.sp,
-                fontWeight = FontWeight.Bold,
-                color = TextPrimary
-            )
-            Spacer(modifier = Modifier.weight(1f))
-            Row(
+        AppTopBar(
+ title = AppStrings.t(language, "shop"),
+ onBack = onBack,
+ trailing = {
+Row(
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier.padding(end = 16.dp)
             ) {
@@ -405,7 +389,8 @@ fun ShopScreen(
                     color = Color(0xFFE0E0E0)
                 )
             }
-        }
+ }
+)
 
         Column(
             modifier = Modifier
